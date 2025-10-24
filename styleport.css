@@ -1,0 +1,158 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.logo span {
+  color: #0078ff;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #0078ff;
+}
+
+/* ===== Hero Section ===== */
+.hero {
+  background: linear-gradient(to right, #0078ff, #00bfff);
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero-text h2 {
+  font-size: 2.2rem;
+}
+
+.hero-text span {
+  color: #ffe600;
+}
+
+.hero-text p {
+  margin: 15px 0 25px;
+  font-size: 1rem;
+}
+
+.btn {
+  background-color: white;
+  color: #0078ff;
+  padding: 10px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: all 0.3s;
+}
+
+.btn:hover {
+  background-color: #ffe600;
+  color: #000;
+}
+
+/* ===== Sections ===== */
+section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+h2 {
+  color: #0078ff;
+  margin-bottom: 20px;
+}
+
+/* ===== Projects ===== */
+.projects {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.project-card {
+  background: white;
+  width: 300px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 20px;
+  text-align: left;
+  transition: transform 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+}
+
+.project-btn {
+  display: inline-block;
+  margin-top: 10px;
+  color: #0078ff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* ===== Skills ===== */
+.skill-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.skill-list span {
+  background: #0078ff;
+  color: white;
+  padding: 8px 18px;
+  border-radius: 20px;
+}
+
+/* ===== Contact ===== */
+.contact p {
+  margin-bottom: 20px;
+}
+
+/* ===== Footer ===== */
+footer {
+  background-color: #0078ff;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+  }
+  .projects {
+    flex-direction: column;
+    align-items: center;
+  }
+}
